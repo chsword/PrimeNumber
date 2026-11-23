@@ -1,31 +1,31 @@
 # 质数算法性能排行榜
 
-> 最后更新：2026-11-16 00:37 UTC
+> 最后更新：2026-11-23 00:33 UTC
 > 基准测试：获取不超过 1,000,000 的所有质数（中位数耗时，单位 ms）
 
 | 排名 | 算法名称 | 中位耗时 (ms) |
 | ---- | -------- | ------------- |
-| 🥇 #1 | 扎基亚质数筛法 (Sieve of Zakiya, SoZ7) | 7.23 |
-| 🥈 #2 | 210-轮位压缩筛 (Wheel-210 Bitwise Sieve) | 7.36 |
-| 🥉 #3 | 位压缩分段筛法 (Bitwise Segmented Sieve) | 7.79 |
-|    #4 | 增强轮筛法 (Enhanced Wheel Sieve, 30030-Wheel) | 9.90 |
-|    #5 | 位压缩筛法 (Bitwise Sieve) | 10.55 |
-|    #6 | 30-轮分段筛法 (Wheel-30 Segmented Sieve) | 11.15 |
-|    #7 | 孙德兰筛法 (Sieve of Sundaram) | 12.36 |
-|    #8 | 欧拉线性分段筛法 (Euler Linear Segmented Sieve) | 13.53 |
-|    #9 | 普里查德筛法 (Sieve of Pritchard) | 13.86 |
-|    #10 | 阿特金筛法 (Sieve of Atkin) | 26.80 |
-|    #11 | 分段筛法 (Segmented Sieve) | 40.87 |
-|    #12 | 欧拉线性筛 (Linear Sieve) | 41.41 |
-|    #13 | 并行分段筛法 (Parallel Segmented Sieve) | 82.27 |
-|    #14 | 轮式因式分解法 (Wheel Factorization, Wheel-30) | 109.36 |
-|    #15 | 埃拉托色尼筛法 (Sieve of Eratosthenes) | 162.17 |
-|    #16 | Baillie-PSW 素性测试 | 226.58 |
-|    #17 | 试除法 (Trial Division) | 250.84 |
-|    #18 | 索洛维-斯特拉森素性测试 (Solovay-Strassen) | 315.71 |
-|    #19 | 费马素性测试 (Fermat Primality Test) | 360.48 |
-|    #20 | 二次弗罗贝尼乌斯测试 (Quadratic Frobenius Test) | 380.23 |
-|    #21 | 米勒-拉宾素性测试 (Miller-Rabin) | 381.10 |
+| 🥇 #1 | 210-轮位压缩筛 (Wheel-210 Bitwise Sieve) | 14.51 |
+| 🥈 #2 | 位压缩筛法 (Bitwise Sieve) | 15.14 |
+| 🥉 #3 | 孙德兰筛法 (Sieve of Sundaram) | 15.83 |
+|    #4 | 扎基亚质数筛法 (Sieve of Zakiya, SoZ7) | 16.56 |
+|    #5 | 位压缩分段筛法 (Bitwise Segmented Sieve) | 19.44 |
+|    #6 | 增强轮筛法 (Enhanced Wheel Sieve, 30030-Wheel) | 20.93 |
+|    #7 | 普里查德筛法 (Sieve of Pritchard) | 22.46 |
+|    #8 | 阿特金筛法 (Sieve of Atkin) | 27.67 |
+|    #9 | 30-轮分段筛法 (Wheel-30 Segmented Sieve) | 29.09 |
+|    #10 | 欧拉线性筛 (Linear Sieve) | 32.32 |
+|    #11 | 欧拉线性分段筛法 (Euler Linear Segmented Sieve) | 37.00 |
+|    #12 | 分段筛法 (Segmented Sieve) | 47.80 |
+|    #13 | 并行分段筛法 (Parallel Segmented Sieve) | 66.03 |
+|    #14 | 埃拉托色尼筛法 (Sieve of Eratosthenes) | 149.75 |
+|    #15 | 轮式因式分解法 (Wheel Factorization, Wheel-30) | 157.70 |
+|    #16 | Baillie-PSW 素性测试 | 287.76 |
+|    #17 | 试除法 (Trial Division) | 293.21 |
+|    #18 | 索洛维-斯特拉森素性测试 (Solovay-Strassen) | 465.86 |
+|    #19 | 费马素性测试 (Fermat Primality Test) | 490.41 |
+|    #20 | 米勒-拉宾素性测试 (Miller-Rabin) | 511.00 |
+|    #21 | 二次弗罗贝尼乌斯测试 (Quadratic Frobenius Test) | 813.68 |
 
 ---
 
